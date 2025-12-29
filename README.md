@@ -69,6 +69,6 @@ modulo1-cge-ce/
 ## 📬 Contato
 Desenvolvido por **Rennê Alpoim**
 📧 rennedcastro@gmail.com  
-🔗 [LinkedIn](https://linkedin.com/in/rennealpoim) *(recomendo incluir!)*  
+🔗 [LinkedIn](https://linkedin.com/in/rennealpoim) 
 🎓 Aluno de Análise de Dados — Digital College | Fortaleza
 
